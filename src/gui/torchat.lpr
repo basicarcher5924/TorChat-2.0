@@ -30,7 +30,7 @@ uses
   Windows, Classes, SysUtils, Forms, Translations,
   tc_config, tc_interface, tc_misc, tc_crypto, tc_vault, dialogs_tc, ui, main;
 
-{$R torchat.res}
+{$R appres.res}
 
 function AllowSetForegroundWindow(Pid: DWORD): BOOL; stdcall; external 'user32.dll';
 
