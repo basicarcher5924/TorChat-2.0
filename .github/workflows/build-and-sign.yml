@@ -49,7 +49,8 @@ jobs:
           Write-Host "RTL dirs (sin fv): $($rtlDirs.Count)"
 
           cd src\gui
-          & "$bin\windres.exe" -O res -o appres.res torchat.rc
+          & "$bin\fpcres.exe" torchat.rc -o appres.res -of res
+          if (!(Test-Path appres.res)) { throw "No se genero appres.res" }
           New-Item -ItemType Directory -Force units-out | Out-Null
 
           # La LCL va ANTES que el RTL para que gane ante cualquier choque de nombres.
