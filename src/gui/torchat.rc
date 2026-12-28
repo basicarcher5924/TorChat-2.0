@@ -1,0 +1,38 @@
+#include <windows.h>
+#pragma code_page(65001)
+MAINICON ICON "torchat.ico"
+ICO_OFFLINE ICON "../../res/offline.ico"
+ICO_CONNECTING ICON "../../res/connecting.ico"
+ICO_ONLINE ICON "../../res/online.ico"
+ICO_AWAY ICON "../../res/away.ico"
+ICO_XA ICON "../../res/xa.ico"
+ICO_EVENT ICON "../../res/event.ico"
+PO_ES RCDATA "../../res/torchat.es.po"
+PO_LCL_ES RCDATA "../../res/lclstrconsts.es.po"
+1 24 "torchat.manifest"
+1 VERSIONINFO
+FILEVERSION 2,0,0,0
+PRODUCTVERSION 2,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "TorChat"
+   VALUE "FileDescription", "TorChat 2.0 instant messenger"
+   VALUE "Comments", "Free software, source code included"
+   VALUE "FileVersion", "2.0"
+   VALUE "InternalName", "TorChat"
+   VALUE "LegalCopyright", "(c) 2026 Basicarcher, GPL v3"
+   VALUE "OriginalFilename", "torchat.exe"
+   VALUE "ProductName", "TorChat 2.0"
+   VALUE "ProductVersion", "2.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

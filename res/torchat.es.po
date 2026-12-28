@@ -1,0 +1,942 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: language.btn_cancel
+msgctxt "language.btn_cancel"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: language.btn_ok
+msgctxt "language.btn_ok"
+msgid "Ok"
+msgstr "Aceptar"
+
+#: language.btn_save_as
+msgctxt "language.btn_save_as"
+msgid "Save as..."
+msgstr "Guardar como..."
+
+#: language.btn_close
+msgctxt "language.btn_close"
+msgid "Close"
+msgstr "Cerrar"
+
+#: language.st_available
+msgctxt "language.st_available"
+msgid "Available"
+msgstr "Disponible"
+
+#: language.st_away
+msgctxt "language.st_away"
+msgid "Away"
+msgstr "Ausente"
+
+#: language.st_extended_away
+msgctxt "language.st_extended_away"
+msgid "Extended away"
+msgstr "Ausente mucho tiempo"
+
+#: language.st_offline
+msgctxt "language.st_offline"
+msgid "Offline"
+msgstr "Desconectado"
+
+#: language.mtb_show_hide_torchat
+msgctxt "language.mtb_show_hide_torchat"
+msgid "Show/Hide TorChat"
+msgstr "Mostrar/ocultar TorChat"
+
+#: language.mtb_quit
+msgctxt "language.mtb_quit"
+msgid "Quit"
+msgstr "Salir"
+
+#: language.mpop_chat
+msgctxt "language.mpop_chat"
+msgid "Chat..."
+msgstr "Chatear..."
+
+#: language.mpop_send_file
+msgctxt "language.mpop_send_file"
+msgid "Send file..."
+msgstr "Enviar archivo..."
+
+#: language.mpop_edit_contact
+msgctxt "language.mpop_edit_contact"
+msgid "Edit contact..."
+msgstr "Editar contacto..."
+
+#: language.mpop_delete_contact
+msgctxt "language.mpop_delete_contact"
+msgid "Delete contact..."
+msgstr "Eliminar contacto..."
+
+#: language.mpop_show_offline_messages
+msgctxt "language.mpop_show_offline_messages"
+msgid "Show queued offline messages"
+msgstr "Ver mensajes pendientes de envío"
+
+#: language.mpop_clear_offline_messages
+msgctxt "language.mpop_clear_offline_messages"
+msgid "Clear queued offline messages"
+msgstr "Borrar mensajes pendientes de envío"
+
+#: language.mpop_activate_log
+msgctxt "language.mpop_activate_log"
+msgid "Activate logging to file"
+msgstr "Activar registro en archivo"
+
+#: language.mpop_stop_log
+msgctxt "language.mpop_stop_log"
+msgid "Stop logging"
+msgstr "Detener registro"
+
+#: language.mpop_delete_existing_log
+msgctxt "language.mpop_delete_existing_log"
+msgid "Delete existing log file"
+msgstr "Borrar el registro existente"
+
+#: language.mpop_delete_and_stop_log
+msgctxt "language.mpop_delete_and_stop_log"
+msgid "Delete log and stop logging"
+msgstr "Borrar y detener el registro"
+
+#: language.mpop_add_contact
+msgctxt "language.mpop_add_contact"
+msgid "Add contact..."
+msgstr "Añadir contacto..."
+
+#: language.mpop_about
+msgctxt "language.mpop_about"
+msgid "About TorChat 2.0"
+msgstr "Acerca de TorChat 2.0"
+
+#: language.mpop_copy_id
+msgctxt "language.mpop_copy_id"
+msgid "Copy my TorChat ID"
+msgstr "Copiar mi ID de TorChat"
+
+#: language.mpop_menu
+msgctxt "language.mpop_menu"
+msgid "Menu"
+msgstr "Menú"
+
+#: language.mpop_settings
+msgctxt "language.mpop_settings"
+msgid "Settings..."
+msgstr "Configuración..."
+
+#: language.mpop_edit_my_profile
+msgctxt "language.mpop_edit_my_profile"
+msgid "Edit my profile..."
+msgstr "Editar mi perfil..."
+
+#: language.cpop_copy
+msgctxt "language.cpop_copy"
+msgid "Copy"
+msgstr "Copiar"
+
+#: language.cbtn_send
+msgctxt "language.cbtn_send"
+msgid "Send"
+msgstr "Enviar"
+
+#: language.d_confirm_delete_title
+msgctxt "language.d_confirm_delete_title"
+msgid "Confirm deletion"
+msgstr "Confirmar eliminación"
+
+#: language.d_confirm_delete_message
+msgctxt "language.d_confirm_delete_message"
+msgid "Really delete this contact?\n(%s %s)\n\nQueued messages and the log file of this contact will also be deleted."
+msgstr "¿Eliminar realmente este contacto?\n(%s %s)\n\nTambién se borrarán sus mensajes pendientes y su archivo de registro."
+
+#: language.d_log_warning_title
+msgctxt "language.d_log_warning_title"
+msgid "TorChat: Logging is active"
+msgstr "TorChat: registro activo"
+
+#: language.d_log_warning_message
+msgctxt "language.d_log_warning_message"
+msgid "Logging to file is activated!\n\nLog File: %s\n\nRemember to delete the log file if you have finished debugging because the log file may contain sensitive information."
+msgstr "¡El registro en archivo está activado!\n\nArchivo: %s\n\nRecuerde borrarlo cuando termine, puede contener información sensible."
+
+#: language.d_warn_used_port_title
+msgctxt "language.d_warn_used_port_title"
+msgid "TorChat: Port already in use"
+msgstr "TorChat: puerto ocupado"
+
+#: language.d_warn_used_port_message
+msgctxt "language.d_warn_used_port_message"
+msgid "Something is already listening at %s:%s, nobody will be able to connect to you. Please choose another port in the settings."
+msgstr "Otro programa ya usa %s:%s, nadie podrá conectarse con usted. Elija otro puerto en la configuración."
+
+#: language.d_warn_unread_title
+msgctxt "language.d_warn_unread_title"
+msgid "TorChat: Unread messages"
+msgstr "TorChat: mensajes sin leer"
+
+#: language.d_warn_unread_message
+msgctxt "language.d_warn_unread_message"
+msgid "There are unread messages.\nThey will be lost forever!\n\nDo you really want to exit TorChat now?"
+msgstr "Hay mensajes sin leer.\n¡Se perderán para siempre!\n\n¿Seguro que quiere salir de TorChat ahora?"
+
+#: language.d_warn_buddy_offline_title
+msgctxt "language.d_warn_buddy_offline_title"
+msgid "TorChat: Buddy is offline"
+msgstr "TorChat: contacto desconectado"
+
+#: language.d_warn_buddy_offline_message
+msgctxt "language.d_warn_buddy_offline_message"
+msgid "This operation is not possible with offline buddies"
+msgstr "Esta operación no es posible con contactos desconectados"
+
+#: language.d_warn_file_empty
+msgctxt "language.d_warn_file_empty"
+msgid "The file '%s' is empty or can not be read."
+msgstr "El archivo '%s' está vacío o no se puede leer."
+
+#: language.d_warn_file_only_one_title
+msgctxt "language.d_warn_file_only_one_title"
+msgid "TorChat: Multiple files"
+msgstr "TorChat: varios archivos"
+
+#: language.d_warn_file_only_one_message
+msgctxt "language.d_warn_file_only_one_message"
+msgid "You may not start multiple file transfers with one operation. Start the transfers individually or send a zip-file instead"
+msgstr "No se pueden iniciar varias transferencias a la vez. Envíe los archivos uno por uno o en un archivo zip"
+
+#: language.d_warn_file_save_error_title
+msgctxt "language.d_warn_file_save_error_title"
+msgid "TorChat: Error saving file"
+msgstr "TorChat: error al guardar"
+
+#: language.d_warn_file_save_error_message
+msgctxt "language.d_warn_file_save_error_message"
+msgid "The file '%s' could not be created.\n\n%s"
+msgstr "No se pudo crear el archivo '%s'.\n\n%s"
+
+#: language.d_warn_file_already_exists_title
+msgctxt "language.d_warn_file_already_exists_title"
+msgid "TorChat: File exists"
+msgstr "TorChat: el archivo existe"
+
+#: language.d_warn_file_already_exists_message
+msgctxt "language.d_warn_file_already_exists_message"
+msgid "The file '%s' already exists.\nOverwrite it?"
+msgstr "El archivo '%s' ya existe.\n¿Sobrescribirlo?"
+
+#: language.dec_title_add
+msgctxt "language.dec_title_add"
+msgid "Add new contact"
+msgstr "Añadir contacto"
+
+#: language.dec_title_edit
+msgctxt "language.dec_title_edit"
+msgid "Edit contact"
+msgstr "Editar contacto"
+
+#: language.dec_torchat_id
+msgctxt "language.dec_torchat_id"
+msgid "TorChat ID"
+msgstr "ID de TorChat"
+
+#: language.dec_display_name
+msgctxt "language.dec_display_name"
+msgid "Display name"
+msgstr "Nombre para mostrar"
+
+#: language.dec_introduction
+msgctxt "language.dec_introduction"
+msgid "Introduction"
+msgstr "Presentación"
+
+#: language.dec_intro_text
+msgctxt "language.dec_intro_text"
+msgid "Hello, this is %s"
+msgstr "Hola, soy %s"
+
+#: language.dec_msg_length
+msgctxt "language.dec_msg_length"
+msgid "The address must be 56 characters long, not %d. (The old addresses with 16 characters do not work anymore, the Tor network has switched them off in 2021.)"
+msgstr "La dirección debe tener 56 caracteres, no %d. (Las direcciones antiguas de 16 caracteres ya no funcionan, la red Tor las desactivó en 2021.)"
+
+#: language.dec_msg_only_alpanum
+msgctxt "language.dec_msg_only_alpanum"
+msgid "The address must only contain the letters a-z and the numbers 2-7"
+msgstr "La dirección solo puede contener las letras a-z y los números 2-7"
+
+#: language.dec_msg_checksum
+msgctxt "language.dec_msg_checksum"
+msgid "This address contains a typing error, please copy it again."
+msgstr "Esta dirección contiene un error, cópiela de nuevo."
+
+#: language.dec_msg_already_on_list
+msgctxt "language.dec_msg_already_on_list"
+msgid "%s is already on your list"
+msgstr "%s ya está en su lista"
+
+#: language.dep_title
+msgctxt "language.dep_title"
+msgid "Edit my profile"
+msgstr "Editar mi perfil"
+
+#: language.dep_name
+msgctxt "language.dep_name"
+msgid "Name"
+msgstr "Nombre"
+
+#: language.dep_text
+msgctxt "language.dep_text"
+msgid "Text"
+msgstr "Texto"
+
+#: language.dep_set_avatar
+msgctxt "language.dep_set_avatar"
+msgid "Set Avatar"
+msgstr "Elegir avatar"
+
+#: language.dep_remove_avatar
+msgctxt "language.dep_remove_avatar"
+msgid "Remove Avatar"
+msgstr "Quitar avatar"
+
+#: language.dep_avatar_select_png
+msgctxt "language.dep_avatar_select_png"
+msgid "Select .PNG file to use as your avatar (will be scaled to 64*64, may contain transparency)"
+msgstr "Elija la imagen para su avatar (se ajustará a 64*64, puede tener transparencia)"
+
+#: language.dep_png_files
+msgctxt "language.dep_png_files"
+msgid "PNG files"
+msgstr "Imágenes"
+
+#: language.dep_all_files
+msgctxt "language.dep_all_files"
+msgid "All files"
+msgstr "Todos los archivos"
+
+#: language.dep_warn_title
+msgctxt "language.dep_warn_title"
+msgid "Avatar selection not possible"
+msgstr "No se puede usar este avatar"
+
+#: language.dep_warn_is_already
+msgctxt "language.dep_warn_is_already"
+msgid "This is already the current avatar"
+msgstr "Este ya es el avatar actual"
+
+#: language.dep_warn_must_be_png
+msgctxt "language.dep_warn_must_be_png"
+msgid "The avatar must be a .png file"
+msgstr "El avatar debe ser un archivo .png"
+
+#: language.dft_file_open_title
+msgctxt "language.dft_file_open_title"
+msgid "Send file to %s"
+msgstr "Enviar archivo a %s"
+
+#: language.dft_file_save_title
+msgctxt "language.dft_file_save_title"
+msgid "Save file from %s"
+msgstr "Guardar archivo de %s"
+
+#: language.dft_send
+msgctxt "language.dft_send"
+msgid "Sending %s\nto %s\n%5.1f%% (%d of %d bytes)"
+msgstr "Enviando %s\na %s\n%5.1f%% (%d de %d bytes)"
+
+#: language.dft_receive
+msgctxt "language.dft_receive"
+msgid "Receiving %s\nfrom %s\n%5.1f%% (%d of %d bytes)"
+msgstr "Recibiendo %s\nde %s\n%5.1f%% (%d de %d bytes)"
+
+#: language.dft_waiting
+msgctxt "language.dft_waiting"
+msgid "waiting for connection"
+msgstr "esperando conexión"
+
+#: language.dft_starting
+msgctxt "language.dft_starting"
+msgid "starting transfer"
+msgstr "iniciando transferencia"
+
+#: language.dft_aborted
+msgctxt "language.dft_aborted"
+msgid "transfer aborted"
+msgstr "transferencia cancelada"
+
+#: language.dft_complete
+msgctxt "language.dft_complete"
+msgid "transfer complete"
+msgstr "transferencia completa"
+
+#: language.dft_error
+msgctxt "language.dft_error"
+msgid "error"
+msgstr "error"
+
+#: language.dft_not_saved
+msgctxt "language.dft_not_saved"
+msgid "The received file has not been saved. Discard it?"
+msgstr "El archivo recibido no se ha guardado. ¿Descartarlo?"
+
+#: language.dset_title
+msgctxt "language.dset_title"
+msgid "TorChat configuration"
+msgstr "Configuración de TorChat"
+
+#: language.dset_net_title
+msgctxt "language.dset_net_title"
+msgid "Network"
+msgstr "Red"
+
+#: language.dset_net_builtin
+msgctxt "language.dset_net_builtin"
+msgid "Use the included Tor (recommended)"
+msgstr "Usar el Tor incluido (recomendado)"
+
+#: language.dset_net_external
+msgctxt "language.dset_net_external"
+msgid "Use a Tor that is already running (you must configure the hidden service yourself)"
+msgstr "Usar un Tor ya en marcha (servicio oculto configurado por usted)"
+
+#: language.dset_net_tor_address
+msgctxt "language.dset_net_tor_address"
+msgid "Tor proxy address"
+msgstr "Dirección del proxy Tor"
+
+#: language.dset_net_tor_socks
+msgctxt "language.dset_net_tor_socks"
+msgid "Socks port"
+msgstr "Puerto Socks"
+
+#: language.dset_net_own_hostname
+msgctxt "language.dset_net_own_hostname"
+msgid "Own TorChat-ID"
+msgstr "ID de TorChat propio"
+
+#: language.dset_net_listen_interface
+msgctxt "language.dset_net_listen_interface"
+msgid "Listen interface"
+msgstr "Interfaz de escucha"
+
+#: language.dset_net_listen_port
+msgctxt "language.dset_net_listen_port"
+msgid "Listen port"
+msgstr "Puerto de escucha"
+
+#: language.dset_gui_title
+msgctxt "language.dset_gui_title"
+msgid "User interface"
+msgstr "Interfaz"
+
+#: language.dset_gui_language
+msgctxt "language.dset_gui_language"
+msgid "Language"
+msgstr "Idioma (Language)"
+
+#: language.dset_gui_open_main_hidden
+msgctxt "language.dset_gui_open_main_hidden"
+msgid "Start with minimized main window"
+msgstr "Iniciar con la ventana principal oculta"
+
+#: language.dset_gui_open_chat_hidden
+msgctxt "language.dset_gui_open_chat_hidden"
+msgid "Stay hidden in the tray when a message arrives"
+msgstr "Seguir oculto junto al reloj cuando llegue un mensaje"
+
+#: language.dset_gui_notification_popup
+msgctxt "language.dset_gui_notification_popup"
+msgid "Notification pop-up"
+msgstr "Avisos emergentes"
+
+#: language.dset_gui_language_auto
+msgctxt "language.dset_gui_language_auto"
+msgid "Automatic"
+msgstr "Automático"
+
+#: language.dset_gui_flash_window
+msgctxt "language.dset_gui_flash_window"
+msgid "Flash window title on new message"
+msgstr "Parpadear la ventana con mensajes nuevos"
+
+#: language.dset_restart
+msgctxt "language.dset_restart"
+msgid "Some changes will take effect after restarting TorChat."
+msgstr "Algunos cambios se aplicarán al reiniciar TorChat."
+
+#: language.dset_misc_title
+msgctxt "language.dset_misc_title"
+msgid "Misc"
+msgstr "Varios"
+
+#: language.dset_misc_temp_in_data
+msgctxt "language.dset_misc_temp_in_data"
+msgid "Store temporary files inside data directory"
+msgstr "Guardar archivos temporales en la carpeta de datos"
+
+#: language.dset_misc_temp_custom_dir
+msgctxt "language.dset_misc_temp_custom_dir"
+msgid "Temporary directory (leave empty for OS-default)"
+msgstr "Carpeta temporal (vacío: la del sistema)"
+
+#: language.notice_delayed_msg_waiting
+msgctxt "language.notice_delayed_msg_waiting"
+msgid "delayed messages waiting to be sent"
+msgstr "mensajes pendientes por enviar"
+
+#: language.notice_delayed_msg_sent
+msgctxt "language.notice_delayed_msg_sent"
+msgid "delayed messages have been sent"
+msgstr "los mensajes pendientes ya se enviaron"
+
+#: language.notice_delayed
+msgctxt "language.notice_delayed"
+msgid "delayed"
+msgstr "pendiente"
+
+#: language.st_msg_sent
+msgctxt "language.st_msg_sent"
+msgid "sent"
+msgstr "enviado"
+
+#: language.st_msg_seen
+msgctxt "language.st_msg_seen"
+msgid "seen"
+msgstr "visto"
+
+#: language.date_today
+msgctxt "language.date_today"
+msgid "Today"
+msgstr "Hoy"
+
+#: language.date_yesterday
+msgctxt "language.date_yesterday"
+msgid "Yesterday"
+msgstr "Ayer"
+
+#: language.msg_offline_title
+msgctxt "language.msg_offline_title"
+msgid "TorChat: queued messages"
+msgstr "TorChat: mensajes pendientes"
+
+#: language.msg_offline_empty
+msgctxt "language.msg_offline_empty"
+msgid "there are no (more) queued messages for %s"
+msgstr "no hay (más) mensajes pendientes para %s"
+
+#: language.msg_offline_queued
+msgctxt "language.msg_offline_queued"
+msgid "queued offline messages for %s:\n\n%s"
+msgstr "mensajes pendientes para %s:\n\n%s"
+
+#: language.bpop_buddy_is_offline
+msgctxt "language.bpop_buddy_is_offline"
+msgid "Buddy is offline"
+msgstr "El contacto está desconectado"
+
+#: language.bpop_connected_awaiting_return_conn
+msgctxt "language.bpop_connected_awaiting_return_conn"
+msgid "Connected, awaiting return connection..."
+msgstr "Conectado, esperando conexión de vuelta..."
+
+#: language.bpop_client_software
+msgctxt "language.bpop_client_software"
+msgid "Client: %s %s"
+msgstr "Cliente: %s %s"
+
+#: language.log_header
+msgctxt "language.log_header"
+msgid "This log file is not signed and has no cogency of proof"
+msgstr "Este registro no está firmado y no tiene valor probatorio"
+
+#: language.log_started
+msgctxt "language.log_started"
+msgid "Logging started"
+msgstr "Registro iniciado"
+
+#: language.log_stopped
+msgctxt "language.log_stopped"
+msgid "Logging stopped"
+msgstr "Registro detenido"
+
+#: language.log_deleted
+msgctxt "language.log_deleted"
+msgid "Log files have been deleted"
+msgstr "El registro se ha borrado"
+
+#: language.log_is_activated
+msgctxt "language.log_is_activated"
+msgid "Logging to file is activated:\n%s"
+msgstr "El registro en archivo está activado:\n%s"
+
+#: language.log_is_stopped_old_log_found
+msgctxt "language.log_is_stopped_old_log_found"
+msgid "Logging is stopped but old log file still exists:\n%s"
+msgstr "El registro está detenido pero aún existe un archivo antiguo:\n%s"
+
+#: language.tor_starting
+msgctxt "language.tor_starting"
+msgid "Connecting to Tor... %d%%"
+msgstr "Conectando a Tor... %d%%"
+
+#: language.tor_ready
+msgctxt "language.tor_ready"
+msgid "Connected to the Tor network"
+msgstr "Conectado a la red Tor"
+
+#: language.tor_offline
+msgctxt "language.tor_offline"
+msgid "Offline"
+msgstr "Desconectado"
+
+#: language.tor_missing
+msgctxt "language.tor_missing"
+msgid "tor.exe not found!"
+msgstr "¡No se encuentra tor.exe!"
+
+#: language.id_copied
+msgctxt "language.id_copied"
+msgid "Your TorChat ID is in the clipboard"
+msgstr "Su ID de TorChat está en el portapapeles"
+
+#: language.popup_online
+msgctxt "language.popup_online"
+msgid "%s is online"
+msgstr "%s está en línea"
+
+#: language.popup_file
+msgctxt "language.popup_file"
+msgid "%s is sending you a file: %s"
+msgstr "%s le envía un archivo: %s"
+
+#: language.chat_file_in
+msgctxt "language.chat_file_in"
+msgid "incoming file: %s"
+msgstr "archivo entrante: %s"
+
+#: language.myself
+msgctxt "language.myself"
+msgid "Me"
+msgstr "Yo"
+
+#: language.about_title
+msgctxt "language.about_title"
+msgid "About TorChat 2.0"
+msgstr "Acerca de TorChat 2.0"
+
+#: language.about_text
+msgctxt "language.about_text"
+msgid "Anonymous serverless instant messenger. Every client is a Tor onion service, the messages go directly from one to the other through the Tor network.\n\nCopyright (C) 2026 Basicarcher\nBased on TorChat (C) 2012 Bernd Kreuss. Onion addresses v3.\n\nFree software, GNU General Public License version 3 or later. TorChat is produced independently from the Tor(R) anonymity software and is not related with or sponsored by torproject.org."
+msgstr "Mensajería instantánea anónima y sin servidores. Cada cliente es un servicio onion de Tor, los mensajes van directamente de uno a otro a través de la red Tor.\n\nCopyright (C) 2026 Basicarcher\nBasado en TorChat (C) 2012 Bernd Kreuss. Direcciones onion v3.\n\nSoftware libre, Licencia Pública General GNU versión 3 o posterior. TorChat se produce de forma independiente del software de anonimato Tor(R) y no está relacionado con torproject.org ni patrocinado por él."
+
+#: language.btn_yes
+msgctxt "language.btn_yes"
+msgid "Yes"
+msgstr "Sí"
+
+#: language.btn_no
+msgctxt "language.btn_no"
+msgid "No"
+msgstr "No"
+
+#: language.ui_welcome
+msgctxt "language.ui_welcome"
+msgid "Select a contact to start chatting, or add a new one with its TorChat ID."
+msgstr "Elija un contacto para chatear o añada uno nuevo con su ID de TorChat."
+
+#: language.ui_your_id
+msgctxt "language.ui_your_id"
+msgid "Your TorChat ID"
+msgstr "Su ID de TorChat"
+
+#: language.ui_starting_id
+msgctxt "language.ui_starting_id"
+msgid "Your ID is being created..."
+msgstr "Se está creando su ID..."
+
+#: language.ui_copy_id
+msgctxt "language.ui_copy_id"
+msgid "Copy my ID"
+msgstr "Copiar mi ID"
+
+#: language.ui_add_contact
+msgctxt "language.ui_add_contact"
+msgid "Add contact"
+msgstr "Añadir contacto"
+
+#: language.ui_me
+msgctxt "language.ui_me"
+msgid "Me"
+msgstr "Yo"
+
+#: language.cpop_copy_all
+msgctxt "language.cpop_copy_all"
+msgid "Copy whole conversation"
+msgstr "Copiar toda la conversación"
+
+#: language.sd_button
+msgctxt "language.sd_button"
+msgid "Self-destruct"
+msgstr "Autodestruir"
+
+#: language.sd_now
+msgctxt "language.sd_now"
+msgid "Destroy this conversation now..."
+msgstr "Destruir esta conversación ahora..."
+
+#: language.sd_contact_menu
+msgctxt "language.sd_contact_menu"
+msgid "Self-destruct conversation..."
+msgstr "Autodestruir conversación..."
+
+#: language.sd_all_menu
+msgctxt "language.sd_all_menu"
+msgid "Self-destruct all conversations..."
+msgstr "Autodestruir todas las conversaciones..."
+
+#: language.sd_timer_title
+msgctxt "language.sd_timer_title"
+msgid "Messages disappear after:"
+msgstr "Los mensajes desaparecen tras:"
+
+#: language.sd_timer_off
+msgctxt "language.sd_timer_off"
+msgid "Never"
+msgstr "Nunca"
+
+#: language.sd_timer_30s
+msgctxt "language.sd_timer_30s"
+msgid "30 seconds"
+msgstr "30 segundos"
+
+#: language.sd_timer_5m
+msgctxt "language.sd_timer_5m"
+msgid "5 minutes"
+msgstr "5 minutos"
+
+#: language.sd_timer_1h
+msgctxt "language.sd_timer_1h"
+msgid "1 hour"
+msgstr "1 hora"
+
+#: language.sd_timer_1d
+msgctxt "language.sd_timer_1d"
+msgid "1 day"
+msgstr "1 día"
+
+#: language.sd_timer_other
+msgctxt "language.sd_timer_other"
+msgid "%d seconds"
+msgstr "%d segundos"
+
+#: language.sd_confirm_title
+msgctxt "language.sd_confirm_title"
+msgid "Self-destruct"
+msgstr "Autodestruir"
+
+#: language.sd_confirm
+msgctxt "language.sd_confirm"
+msgid "Destroy the conversation with %s?\n\nMessages, queued messages and the log file will be deleted here and, if their TorChat allows it, also on the computer of your contact. Files that have already been saved are not deleted. This can not be undone."
+msgstr "¿Destruir la conversación con %s?\n\nSe borrarán los mensajes, los pendientes de envío y el registro en este equipo y, si su TorChat lo permite, también en el de su contacto. Los archivos ya guardados no se borran. No se puede deshacer."
+
+#: language.sd_confirm_all
+msgctxt "language.sd_confirm_all"
+msgid "Destroy ALL conversations?\n\nMessages, queued messages and log files of all contacts will be deleted here and, if their TorChat allows it, also on the computers of your contacts. Files that have already been saved are not deleted. This can not be undone."
+msgstr "¿Destruir TODAS las conversaciones?\n\nSe borrarán los mensajes, los pendientes de envío y los registros de todos los contactos en este equipo y, si su TorChat lo permite, también en los de sus contactos. Los archivos ya guardados no se borran. No se puede deshacer."
+
+#: language.sd_confirm_button
+msgctxt "language.sd_confirm_button"
+msgid "Destroy"
+msgstr "Destruir"
+
+#: language.sd_done_local
+msgctxt "language.sd_done_local"
+msgid "Conversation destroyed on this computer"
+msgstr "Conversación destruida en este equipo"
+
+#: language.sd_waiting
+msgctxt "language.sd_waiting"
+msgid "It will be destroyed on the other side as soon as your contact is online"
+msgstr "Se destruirá en el otro equipo en cuanto su contacto se conecte"
+
+#: language.sd_done_remote
+msgctxt "language.sd_done_remote"
+msgid "Also destroyed on the other side"
+msgstr "Destruida también en el otro equipo"
+
+#: language.sd_refused
+msgctxt "language.sd_refused"
+msgid "Your contact does not allow to destroy the conversation on their computer"
+msgstr "Su contacto no permite destruir la conversación en su equipo"
+
+#: language.sd_unsupported
+msgctxt "language.sd_unsupported"
+msgid "Your contact has an older version without self-destruction, their copy still exists"
+msgstr "Su contacto tiene una versión anterior sin autodestrucción: su copia sigue existiendo"
+
+#: language.sd_by_buddy
+msgctxt "language.sd_by_buddy"
+msgid "%s has destroyed this conversation"
+msgstr "%s ha destruido esta conversación"
+
+#: language.sd_timer_set
+msgctxt "language.sd_timer_set"
+msgid "Messages now disappear after: %s"
+msgstr "Los mensajes desaparecen ahora tras: %s"
+
+#: language.sd_timer_set_buddy
+msgctxt "language.sd_timer_set_buddy"
+msgid "%s has changed it, messages now disappear after: %s"
+msgstr "%s lo ha cambiado: los mensajes desaparecen ahora tras: %s"
+
+#: language.sd_timer_refused
+msgctxt "language.sd_timer_refused"
+msgid "Your contact does not allow disappearing messages, they only disappear here"
+msgstr "Su contacto no permite mensajes temporales: solo desaparecen en este equipo"
+
+#: language.sd_timer_unsupported
+msgctxt "language.sd_timer_unsupported"
+msgid "Your contact has an older version, messages only disappear on this computer"
+msgstr "Su contacto tiene una versión anterior: los mensajes solo desaparecen en este equipo"
+
+#: language.sd_allow
+msgctxt "language.sd_allow"
+msgid "Contacts may destroy our conversation on this computer, including the log"
+msgstr "Mis contactos pueden destruir nuestra conversación en este equipo, incluido el registro"
+
+#: language.dset_gui_theme
+msgctxt "language.dset_gui_theme"
+msgid "Appearance"
+msgstr "Aspecto"
+
+#: language.dset_gui_theme_auto
+msgctxt "language.dset_gui_theme_auto"
+msgid "Same as Windows"
+msgstr "Igual que Windows"
+
+#: language.dset_gui_theme_light
+msgctxt "language.dset_gui_theme_light"
+msgid "Light"
+msgstr "Claro"
+
+#: language.dset_gui_theme_dark
+msgctxt "language.dset_gui_theme_dark"
+msgid "Dark"
+msgstr "Oscuro"
+
+#: language.dset_gui_classic_mode
+msgctxt "language.dset_gui_classic_mode"
+msgid "Classic mode: contact list only, each chat in its own window"
+msgstr "Modo clásico: solo la lista de contactos, cada chat en su ventana"
+
+#: language.dset_sec_title
+msgctxt "language.dset_sec_title"
+msgid "Security"
+msgstr "Seguridad"
+
+#: language.dset_sec_notrace
+msgctxt "language.dset_sec_notrace"
+msgid "No-trace mode: keep no logs or temporary files on disk"
+msgstr "Modo sin rastro: no guardar registros ni archivos temporales en el disco"
+
+#: language.dset_sec_notrace_hint
+msgctxt "language.dset_sec_notrace_hint"
+msgid "Nothing you write is saved on this computer. Takes effect after restarting."
+msgstr "Nada de lo que escribas se guarda en este equipo. Se aplica al reiniciar."
+
+#: language.dset_sec_pass_intro
+msgctxt "language.dset_sec_pass_intro"
+msgid "Protect this profile (your identity, contacts and history) with a passphrase. It is encrypted while TorChat is closed and asked for when it opens."
+msgstr "Protege este perfil (tu identidad, contactos e historial) con una contraseña. Se cifra mientras TorChat está cerrado y se pide al abrirlo."
+
+#: language.dset_sec_pass_status_on
+msgctxt "language.dset_sec_pass_status_on"
+msgid "This profile is protected with a passphrase."
+msgstr "Este perfil está protegido con una contraseña."
+
+#: language.dset_sec_pass_status_off
+msgctxt "language.dset_sec_pass_status_off"
+msgid "This profile is not protected."
+msgstr "Este perfil no está protegido."
+
+#: language.dset_sec_pass_off
+msgctxt "language.dset_sec_pass_off"
+msgid "Protect with a passphrase..."
+msgstr "Proteger con una contraseña..."
+
+#: language.dset_sec_pass_on
+msgctxt "language.dset_sec_pass_on"
+msgid "Remove passphrase..."
+msgstr "Quitar la contraseña..."
+
+#: language.dset_sec_pass_new
+msgctxt "language.dset_sec_pass_new"
+msgid "New passphrase (at least 8 characters)"
+msgstr "Nueva contraseña (al menos 8 caracteres)"
+
+#: language.dset_sec_pass_repeat
+msgctxt "language.dset_sec_pass_repeat"
+msgid "Repeat the passphrase"
+msgstr "Repite la contraseña"
+
+#: language.dset_sec_pass_mismatch
+msgctxt "language.dset_sec_pass_mismatch"
+msgid "The two passphrases do not match."
+msgstr "Las dos contraseñas no coinciden."
+
+#: language.dset_sec_pass_short
+msgctxt "language.dset_sec_pass_short"
+msgid "Please use at least 8 characters."
+msgstr "Usa al menos 8 caracteres."
+
+#: language.dset_sec_pass_warn
+msgctxt "language.dset_sec_pass_warn"
+msgid "Important: if you forget this passphrase, your identity and messages cannot be recovered. There is no way to reset it."
+msgstr "Importante: si olvidas esta contraseña, tu identidad y tus mensajes no se podrán recuperar. No hay forma de restablecerla."
+
+#: language.dset_sec_pass_set
+msgctxt "language.dset_sec_pass_set"
+msgid "Passphrase set. The profile will be encrypted when you close TorChat."
+msgstr "Contraseña establecida. El perfil se cifrará cuando cierres TorChat."
+
+#: language.dset_sec_pass_remove_q
+msgctxt "language.dset_sec_pass_remove_q"
+msgid "Remove the passphrase? The profile will no longer be encrypted on this computer."
+msgstr "¿Quitar la contraseña? El perfil dejará de estar cifrado en este equipo."
+
+#: language.dset_sec_pass_removed
+msgctxt "language.dset_sec_pass_removed"
+msgid "Passphrase removed."
+msgstr "Contraseña eliminada."
+
+#: language.dset_sec_wipe
+msgctxt "language.dset_sec_wipe"
+msgid "Delete this profile from this computer..."
+msgstr "Borrar este perfil de este equipo..."
+
+#: language.dset_sec_wipe_intro
+msgctxt "language.dset_sec_wipe_intro"
+msgid "Panic button: securely erase this identity, contacts and history from this computer and close TorChat at once."
+msgstr "Botón de pánico: borra de forma segura esta identidad, contactos e historial de este equipo y cierra TorChat de inmediato."
+
+#: language.dset_sec_wipe_q
+msgctxt "language.dset_sec_wipe_q"
+msgid "This permanently erases your identity, your contacts and every message from THIS computer, and closes TorChat. It cannot be undone. Continue?"
+msgstr "Esto borra de forma permanente tu identidad, tus contactos y todos los mensajes de ESTE equipo, y cierra TorChat. No se puede deshacer. ¿Continuar?"
+
+#: language.dset_unlock_title
+msgctxt "language.dset_unlock_title"
+msgid "Unlock profile"
+msgstr "Desbloquear perfil"
+
+#: language.dset_unlock_prompt
+msgctxt "language.dset_unlock_prompt"
+msgid "Enter the passphrase for this profile to unlock it."
+msgstr "Escribe la contraseña de este perfil para desbloquearlo."
+
+#: language.dset_unlock_wrong
+msgctxt "language.dset_unlock_wrong"
+msgid "Wrong passphrase."
+msgstr "Contraseña incorrecta."

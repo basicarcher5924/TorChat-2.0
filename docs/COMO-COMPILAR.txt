@@ -1,0 +1,11 @@
+Compilar TorChat 2.0
+====================
+TorChat 2.0 se compila con una sola bandera de compilación que se pasa a FPC:
+
+    DEFS=-dTORCHAT2
+
+Con build.sh:
+    FPCW=... OUT=... DEFS=-dTORCHAT2 ./build.sh
+
+El define TORCHAT2 fija el layout de TorChat 2.0 (lista de contactos y cada
+chat en su propia ventana).
