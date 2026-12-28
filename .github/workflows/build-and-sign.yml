@@ -1,0 +1,129 @@
+name: build-and-sign
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar Lazarus
+        run: choco install lazarus -y --no-progress
+
+      - name: Compilar torchat.exe
+        shell: pwsh
+        run: |
+          $laz = "C:\lazarus"
+          if (!(Test-Path $laz)) {
+            $laz = (Get-ChildItem C:\ -Directory -Filter lazarus* | Select-Object -First 1).FullName
+          }
+          $fpcdir = (Get-ChildItem "$laz\fpc" -Directory | Select-Object -First 1).FullName
+          $bin   = "$fpcdir\bin\x86_64-win64"
+          $units = "$fpcdir\units\x86_64-win64"
+          Write-Host "Lazarus: $laz    FPC: $fpcdir"
+          cd src\gui
+          & "$bin\windres.exe" -O res -o torchat.res torchat.rc
+          New-Item -ItemType Directory -Force units-out | Out-Null
+          & "$bin\fpc.exe" -Twin64 -Px86_64 -MObjFPC -Scgi -O2 -XX -CX `
+            -dTORCHAT2 -dLCL -dLCLwin32 `
+            "-Fu$units\*" -Fu..\core `
+            "-Fu$laz\components\lazutils" "-Fi$laz\components\lazutils" `
+            "-Fu$laz\components\freetype" `
+            "-Fu$laz\lcl" "-Fu$laz\lcl\widgetset" "-Fu$laz\lcl\forms" "-Fu$laz\lcl\interfaces\win32" `
+            "-Fi$laz\lcl" "-Fi$laz\lcl\include" "-Fi$laz\lcl\interfaces\win32" `
+            -FUunits-out -WG -WR -otorchat.exe torchat.lpr
+          if (!(Test-Path torchat.exe)) { throw "No se genero torchat.exe" }
+          Get-Item torchat.exe | Select-Object Name,Length
+
+      - name: Publicar el .exe sin firmar
+        id: unsigned
+        uses: actions/upload-artifact@v4
+        with:
+          name: torchat-unsigned
+          path: src/gui/torchat.exe
+
+      - name: Firmar con SignPath
+        if: ${{ env.SIGNPATH_API_TOKEN != '' }}
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ secrets.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: torchat
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: initial
+          github-artifact-id: ${{ steps.unsigned.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: signed
+
+      - name: Publicar el .exe firmado
+        if: ${{ env.SIGNPATH_API_TOKEN != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: torchat-signed
+          path: signed/torchat.exename: build-and-sign
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar Lazarus
+        run: choco install lazarus -y --no-progress
+
+      - name: Compilar torchat.exe
+        shell: pwsh
+        run: |
+          $laz = "C:\lazarus"
+          if (!(Test-Path $laz)) {
+            $laz = (Get-ChildItem C:\ -Directory -Filter lazarus* | Select-Object -First 1).FullName
+          }
+          $fpcdir = (Get-ChildItem "$laz\fpc" -Directory | Select-Object -First 1).FullName
+          $bin   = "$fpcdir\bin\x86_64-win64"
+          $units = "$fpcdir\units\x86_64-win64"
+          Write-Host "Lazarus: $laz    FPC: $fpcdir"
+          cd src\gui
+          & "$bin\windres.exe" -O res -o torchat.res torchat.rc
+          New-Item -ItemType Directory -Force units-out | Out-Null
+          & "$bin\fpc.exe" -Twin64 -Px86_64 -MObjFPC -Scgi -O2 -XX -CX `
+            -dTORCHAT2 -dLCL -dLCLwin32 `
+            "-Fu$units\*" -Fu..\core `
+            "-Fu$laz\components\lazutils" "-Fi$laz\components\lazutils" `
+            "-Fu$laz\components\freetype" `
+            "-Fu$laz\lcl" "-Fu$laz\lcl\widgetset" "-Fu$laz\lcl\forms" "-Fu$laz\lcl\interfaces\win32" `
+            "-Fi$laz\lcl" "-Fi$laz\lcl\include" "-Fi$laz\lcl\interfaces\win32" `
+            -FUunits-out -WG -WR -otorchat.exe torchat.lpr
+          if (!(Test-Path torchat.exe)) { throw "No se genero torchat.exe" }
+          Get-Item torchat.exe | Select-Object Name,Length
+
+      - name: Publicar el .exe sin firmar
+        id: unsigned
+        uses: actions/upload-artifact@v4
+        with:
+          name: torchat-unsigned
+          path: src/gui/torchat.exe
+
+      - name: Firmar con SignPath
+        if: ${{ env.SIGNPATH_API_TOKEN != '' }}
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ secrets.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: torchat
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: initial
+          github-artifact-id: ${{ steps.unsigned.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: signed
+
+      - name: Publicar el .exe firmado
+        if: ${{ env.SIGNPATH_API_TOKEN != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: torchat-signed
+          path: signed/torchat.exe
