@@ -15,25 +15,41 @@ jobs:
       - name: Compilar torchat.exe
         shell: pwsh
         run: |
+          $ErrorActionPreference = "Stop"
           $laz = "C:\lazarus"
           if (!(Test-Path $laz)) {
             $laz = (Get-ChildItem C:\ -Directory -Filter lazarus* | Select-Object -First 1).FullName
           }
           $fpcdir = (Get-ChildItem "$laz\fpc" -Directory | Select-Object -First 1).FullName
-          $bin   = "$fpcdir\bin\x86_64-win64"
-          $units = "$fpcdir\units\x86_64-win64"
-          Write-Host "Lazarus: $laz    FPC: $fpcdir"
+          $bin = "$fpcdir\bin\x86_64-win64"
+          $rtl = "$fpcdir\units\x86_64-win64"
+
+          function Find-UnitDir($root, $ppu, $mustMatch) {
+            $items = Get-ChildItem $root -Recurse -Filter $ppu -ErrorAction SilentlyContinue
+            if ($mustMatch) { $items = $items | Where-Object { $_.FullName -match $mustMatch } }
+            $hit = $items | Select-Object -First 1
+            if (-not $hit) { throw "No encontre $ppu bajo $root (Lazarus incompleto?)" }
+            return $hit.Directory.FullName
+          }
+
+          $lclBase  = Find-UnitDir "$laz\lcl\units" "controls.ppu" $null
+          $lclWs    = Find-UnitDir "$laz\lcl\units" "interfaces.ppu" "win32"
+          $lazUtils = Find-UnitDir "$laz\components" "lazutf8.ppu" $null
+
+          Write-Host "FPC:      $bin"
+          Write-Host "RTL:      $rtl"
+          Write-Host "LCL base: $lclBase"
+          Write-Host "LCL win32:$lclWs"
+          Write-Host "LazUtils: $lazUtils"
+
           cd src\gui
-          & "$bin\windres.exe" -O res -o torchat.res torchat.rc
+          & "$bin\windres.exe" -O res -o appres.res torchat.rc
           New-Item -ItemType Directory -Force units-out | Out-Null
-          & "$bin\fpc.exe" -Twin64 -Px86_64 -MObjFPC -Scgi -O2 -XX -CX `
+          & "$bin\fpc.exe" -Twin64 -Px86_64 -MObjFPC -Scgi -O2 -XX -CX -WG -WR `
             -dTORCHAT2 -dLCL -dLCLwin32 `
-            "-Fu$units\*" -Fu..\core `
-            "-Fu$laz\components\lazutils" "-Fi$laz\components\lazutils" `
-            "-Fu$laz\components\freetype" `
-            "-Fu$laz\lcl" "-Fu$laz\lcl\widgetset" "-Fu$laz\lcl\forms" "-Fu$laz\lcl\interfaces\win32" `
-            "-Fi$laz\lcl" "-Fi$laz\lcl\include" "-Fi$laz\lcl\interfaces\win32" `
-            -FUunits-out -WG -WR -otorchat.exe torchat.lpr
+            "-Fu$rtl\*" -Fu..\core `
+            "-Fu$lclBase" "-Fu$lclWs" "-Fu$lazUtils" `
+            -FUunits-out -otorchat.exe torchat.lpr
           if (!(Test-Path torchat.exe)) { throw "No se genero torchat.exe" }
           Get-Item torchat.exe | Select-Object Name,Length
 
