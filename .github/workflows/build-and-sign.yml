@@ -36,20 +36,31 @@ jobs:
           $lclWs    = Find-UnitDir "$laz\lcl\units" "interfaces.ppu" "win32"
           $lazUtils = Find-UnitDir "$laz\components" "lazutf8.ppu" $null
 
-          Write-Host "FPC:      $bin"
-          Write-Host "RTL:      $rtl"
+          # Subcarpetas del RTL, EXCEPTO 'fv' (Free Vision tiene unidades Menus/Dialogs
+          # con el mismo nombre que la LCL y rompen la compilacion).
+          $rtlDirs = @(Get-ChildItem $rtl -Directory -ErrorAction SilentlyContinue |
+                       Where-Object { $_.Name -ne 'fv' } |
+                       ForEach-Object { "-Fu" + $_.FullName })
+
+          Write-Host "FPC bin:  $bin"
           Write-Host "LCL base: $lclBase"
           Write-Host "LCL win32:$lclWs"
           Write-Host "LazUtils: $lazUtils"
+          Write-Host "RTL dirs (sin fv): $($rtlDirs.Count)"
 
           cd src\gui
           & "$bin\windres.exe" -O res -o appres.res torchat.rc
           New-Item -ItemType Directory -Force units-out | Out-Null
-          & "$bin\fpc.exe" -Twin64 -Px86_64 -MObjFPC -Scgi -O2 -XX -CX -WG -WR `
-            -dTORCHAT2 -dLCL -dLCLwin32 `
-            "-Fu$rtl\*" -Fu..\core `
-            "-Fu$lclBase" "-Fu$lclWs" "-Fu$lazUtils" `
-            -FUunits-out -otorchat.exe torchat.lpr
+
+          # La LCL va ANTES que el RTL para que gane ante cualquier choque de nombres.
+          $opts = @(
+            "-n","-Twin64","-Px86_64","-MObjFPC","-Scgi","-O2","-XX","-CX","-WG","-WR",
+            "-dTORCHAT2","-dLCL","-dLCLwin32",
+            "-FD$bin",
+            "-Fu..\core","-Fu$lclBase","-Fu$lclWs","-Fu$lazUtils"
+          ) + $rtlDirs + @("-FUunits-out","-otorchat.exe","torchat.lpr")
+
+          & "$bin\fpc.exe" @opts
           if (!(Test-Path torchat.exe)) { throw "No se genero torchat.exe" }
           Get-Item torchat.exe | Select-Object Name,Length
 
